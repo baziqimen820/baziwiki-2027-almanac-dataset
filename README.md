@@ -20,6 +20,8 @@ An open snapshot of BaziWiki's Gregorian 2027 Chinese almanac for calendar widge
 
 Try the [interactive 2027 overview](https://baziwiki.com/zeri-2027?utm_source=github&utm_medium=referral&utm_campaign=almanac2027) or open [May 15 in the day calendar](https://baziwiki.com/wannianli?utm_source=github&utm_medium=referral&utm_campaign=almanac2027#date=2027-05-15). 日曆連結使用 `#date=YYYY-MM-DD`，開啟時會直接選中當天。
 
+[實例：從五個週末看婚期，讀懂「未列」和「忌」的差別](examples/wedding-2027/) · 內附兩張原圖。
+
 ## 來源與授權 / Source and license
 
 引用時請標示「八字奇門網（BaziWiki）2027 通書公開資料」。附上[原始資料連結](https://baziwiki.com/api/public/2027-almanac.json)、[CC BY 4.0 授權連結](https://creativecommons.org/licenses/by/4.0/)並註明改動。此處 JSON 只重新排版，CSV 則抽出並拆分原有節氣的日期、時刻與名稱。
