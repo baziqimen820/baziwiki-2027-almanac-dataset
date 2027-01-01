@@ -1,0 +1,20 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 八字奇門網 (BaziWiki)
+https://baziwiki.com/
+
+The dataset files are licensed under Creative Commons Attribution 4.0
+International. See the full license and its legal text at
+https://creativecommons.org/licenses/by/4.0/
+
+You may share or adapt the data, including for commercial use. Give
+appropriate credit, provide links to the source and this license, and
+indicate if changes were made.
+
+Source dataset
+https://baziwiki.com/api/public/2027-almanac.json
+
+Changes in this distribution
+The JSON snapshot is reformatted without changing its public field values.
+The CSV extracts the date, local time in UTC+8, and Traditional Chinese
+name from each solar term in the JSON.
